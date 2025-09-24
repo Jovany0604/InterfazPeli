@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Peliculas - iOS Style</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Orbes animados de fondo -->
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <div class="card">
+            <!-- Encabezado -->
+            <div class="header">
+                <div class="icon-container">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" width="40" height="40">
+        <path d="M4 6C4 4.89543 4.89543 4 6 4H18C19.1046 4 20 4.89543 20 6V18C20 19.1046 19.1046 20 18 20H6C4.89543 20 4 19.1046 4 18V6ZM8 7H6V9H8V7ZM18 7H16V9H18V7ZM8 11H6V13H8V11ZM18 11H16V13H18V11ZM8 15H6V17H8V15ZM18 15H16V17H18V15ZM10 7V17H14V7H10Z"/>
+    </svg>
+</div>
+
+                <h1>Registro de Peliculas</h1>
+                <p class="subtitle">Ingresa los datos de la nueva película</p>
+            </div>
+
+            <!-- Formulario -->
+            <form id="movieForm">
+                <!-- Campo Título -->
+                <div class="form-group">
+                    <label for="title">Título</label>
+                    <input type="text" 
+                           id="title" 
+                           name="title" 
+                           placeholder="Ej: Inception" 
+                           required>
+                </div>
+
+                <!-- Campo Género -->
+                <div class="form-group">
+                    <label for="genre">Género</label>
+                    <select id="genre" name="genre" required>
+                        <option value="">Selecciona un género</option>
+                        <option value="action">Acción</option>
+                        <option value="comedy">Comedia</option>
+                        <option value="drama">Drama</option>
+                        <option value="horror">Terror</option>
+                        <option value="scifi">Ciencia Ficción</option>
+                        <option value="romance">Romance</option>
+                        <option value="thriller">Thriller</option>
+                        <option value="animation">Animación</option>
+                        <option value="documentary">Documental</option>
+                    </select>
+                </div>
+
+                <!-- Campo Duración -->
+                <div class="form-group">
+                    <label for="duration">Duración (minutos)</label>
+                    <input type="number" 
+                           id="duration" 
+                           name="duration" 
+                           placeholder="Ej: 148" 
+                           min="1" 
+                           required>
+                </div>
+
+                <!-- Botones -->
+                <div class="button-group">
+                    <button type="submit" class="btn-primary">
+                        Guardar
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="clearForm()">
+                        Limpiar formulario
+                    </button>
+                    <button type="button" class="btn-full" onclick="closeWindow()">
+                        Cerrar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Mensaje de éxito -->
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" 
+                      d="M5 13l4 4L19 7"></path>
+            </svg>
+        </div>
+        <span class="success-text">Película guardada exitosamente</span>
+    </div>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
